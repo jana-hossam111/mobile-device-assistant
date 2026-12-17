@@ -39,3 +39,6 @@ curl -X POST localhost:8000/extract -H "Content-Type: application/json" \
 
 ## Tests
 `python -m pytest -q` (offline: fake LLM + fake embedder)
+
+## Demo
+![demo](demo.png)
