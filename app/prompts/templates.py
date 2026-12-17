@@ -29,8 +29,9 @@ def build_user_prompt(text: str) -> str:
     # strip delimiter look-alikes so the data cannot close the tag early
     safe = text.replace("<external_data>", "").replace("</external_data>", "")
     return (
-        "Extract the device specifications from the data below and return JSON matching "
-        "the schema from the system message.\n\n"
+        "Extract the device specifications from the data below.\n"
+        "Return ONLY a JSON object matching exactly this schema:\n"
+        f"{_SCHEMA}\n\n"
         f"<external_data>\n{safe}\n</external_data>"
     )
 
