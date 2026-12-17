@@ -1,0 +1,11 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+pydantic>=2.0
+openai>=1.0.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.2.2
+python-dotenv>=1.0.0
+numpy>=1.20.0
+# dev / tests
+pytest>=7.0
+httpx>=0.24
